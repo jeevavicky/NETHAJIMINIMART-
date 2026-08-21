@@ -1,0 +1,6 @@
+{
+  "name": "NETHAJI MINI MART",
+  "description": "Nethaji Mini Mart grocery shopping app featuring categorized supermarket catalog, deals, cart management, customer loyalty rewards, real-time live order tracking, and admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
